@@ -1,0 +1,1 @@
+The approach combines CLAHE enhancement, data augmentation, and SMOTE to improve image quality, handle class imbalance, and enhance feature learning. Six CNN architectures are trained individually and combined with ensemble voting strategies (soft and hard voting) for improved diagnostic performance.
